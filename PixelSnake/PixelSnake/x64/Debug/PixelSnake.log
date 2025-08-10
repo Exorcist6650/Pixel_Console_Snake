@@ -1,0 +1,3 @@
+﻿  Main.cpp
+C:\Users\Admin\Desktop\C++\Практика\PixelSnake\PixelSnake\Main.cpp(249,17): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  PixelSnake.vcxproj -> C:\Users\Admin\Desktop\C++\Практика\PixelSnake\x64\Debug\PixelSnake.exe
